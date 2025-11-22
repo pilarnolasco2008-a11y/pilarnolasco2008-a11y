@@ -1,5 +1,5 @@
 <h1 align="center">Hola 👋, soy Pilar</h1>
-<h3 align="center">Yo soy México, Hidalgo, me canta los frapes</h3>
+<h3 align="center">Yo soy México, Hidalgo, me encantan los Café frappé</h3>
 
 - 📔Soy estudiante de UNI **UTEC**
 
