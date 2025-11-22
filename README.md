@@ -1,16 +1,22 @@
-## Hi there 👋
+<h1 align="center">Hola 👋, soy Pilar</h1>
+<h3 align="center">Yo soy México, Hidalgo, me canta los frapes</h3>
 
-<!--
-**pilarnolasco2008-a11y/pilarnolasco2008-a11y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 📔Soy estudiante de UNI **UTEC**
 
-Here are some ideas to get you started:
+- 🌱 Actualmente estoy aprendiendo **un curso de Python**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🤝 Busco ayuda con **programación**
+
+- 💬 Pregúntame sobre **recetas de cocina, un poco de costura y tejidos, buena en manualidades**
+
+- 📫 Cómo contactarme **pilar.nolasco2008@gmail.com**
+
+- ⚡ Dato curioso **me gusta mucho las series japonesas**
+
+<h3 align="left">Conéctate conmigo:</h3>
+<p align="left">
+<a href="https://dev.to/pilar" target="blank"><img align="center" src=" https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="pilar" height="30" width="40" /></a>
+<a href="https://fb.com/pilar nolasco pérez" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="pilar nolasco pérez" height="30" width="40" /></a>
+<a href="https://instagram.com/pilar_nolasco_p" objetivo="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="pilar_nolasco_p" altura="30" ancho="40" /></a>
+</p>
+
